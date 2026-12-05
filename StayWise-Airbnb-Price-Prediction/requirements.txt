@@ -1,0 +1,26 @@
+cat > .gitignore <<'EOF'
+# Python files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# MLflow files
+mlflow.db
+mlruns/
+
+# AWS credentials and secrets
+.env
+*.pem
+
+# Raw datasets
+*.csv
+
+# Mac system files
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+EOF
